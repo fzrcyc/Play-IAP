@@ -1,0 +1,34 @@
+# Mac
+.DS_Store
+
+# Vim
+*.swp
+
+**/.idea
+
+
+# 敏感配置文件
+**/service-account*.json
+**/service-account-firebase.json
+**/keystore.properties
+*.keystore
+*.jks
+*.pepk
+**/google-services.json
+**/local.properties
+
+# 构建产物（通常已包含）
+build/
+**/build/
+lib/
+**/lib/
+node_modules/
+
+# 日志文件
+*.log
+firestore-debug.log
+pubsub-debug.log
+
+# 其他敏感文件
+note.txt
+
